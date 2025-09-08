@@ -1,0 +1,106 @@
+.project7
+{
+    width:1000px;
+    display:flex;
+    flex-direction:column;
+    border:100px solid balck;
+    
+}
+body
+{
+    font-family:Arial;
+    
+}
+header
+{
+    background-color:#005f73;
+    color:white;
+    padding:15px 20px;
+    width:960px;
+}
+.header-container
+{
+    display:flex;
+    flex-direction:row;
+    justify-content:space-between;
+    align-items:center;
+    
+}
+nav ul
+{
+    list-style:none;
+    display:flex;
+}
+nav ul li
+{
+    margin-right:20px;
+    font-size:18px;
+}
+.office-image
+{
+    object-fit:cover;
+    width:1000px;
+}
+
+.image-container
+{
+    position:relative;
+    display:flex;
+    flex-direction:row;
+    align-items:center;
+    justify-content:center;
+    background-image:cover;
+    margin-left:-54px;
+}
+.image-inside-container
+{
+    position:absolute;
+    color:rgb(251, 243, 243);
+    background-color:rgba(0,0,0,0.5);
+    text-align:center;
+    padding:100px;
+    line-height:30px;
+}
+.hero-button
+{
+    color:rgb(249, 235, 235);
+    background-color:rgb(255, 85, 34);
+    text-decoration:none;
+    padding:13px 15px;
+    border-radius:4px;
+}
+.services-class
+{
+    text-align:center;
+}
+.aboutus-class
+{
+    text-align:center;
+    line-height:25px;
+    background-color:rgba(0,0,0,0.06);
+    padding:10px;
+}
+.total-matter-container
+{
+    display:flex;
+    flex-direction:column;
+}
+#services:hover
+{
+    color:#ababab;
+    cursor:pointer;
+}
+#aboutus:hover
+{
+    color:#ababab;
+    cursor:pointer;
+}
+#contact:hover
+{
+    color:#ababab;
+    cursor:pointer;
+}
+.containers3
+{
+    width:900px;
+}

@@ -1,0 +1,40 @@
+ .project9
+{
+    width:1000px;
+    height:550px;
+    background-color:#e8f4f8;
+    position:relative;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.matter-container
+{
+    text-align:center;
+    width:470px;
+    padding:40px;
+    
+}
+.matter-total-container
+{
+    width:550px;
+background-color:white;
+position:absolute;
+border-radius:8px;
+box-shadow:2px 4px 8px rgb(127, 125, 125);
+    
+}
+.button
+{
+    background-color:rgb(39, 191, 39);
+    color:white;
+    border-radius:4px;
+    padding:10px 15px;
+    border:none;
+    font-size:16px;
+}
+.button:hover
+{
+    background-color:#45a049;
+}

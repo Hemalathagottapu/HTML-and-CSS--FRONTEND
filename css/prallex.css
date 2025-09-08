@@ -1,0 +1,32 @@
+#section1
+{
+    background-image:url("parallex.jpg");
+}
+#section2
+{
+    background-image:url("parallex2.jpg");
+}
+.parallex-site
+{
+    background-attachment:fixed;
+    background-position:center;
+    background-repeat:no-repeat;
+    background-size:cover;
+    height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    color:white;
+    text-shadow:2px 2px 4px #000000;
+}
+.content-section
+{
+    background-color:#f1f1f1;
+    padding:20px;text-align:center;
+}
+.content-section p
+{
+    margin:0 auto;
+    width:80%;
+    text-align:center;
+}

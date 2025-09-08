@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/form.css"/>
+</head>
+<body>
+    <div class="project8"> 
+    <form class="survey-form">
+        <h1>FeedBack Survary Form</h1>
+        <div>
+                <label for="name">Name:</label>
+            <br>
+            <input type="text" id="name" name="name" required>
+        </div>
+        
+        <div>
+            <label for="email">Email:</label>
+        <br>
+        <input type="email" id="emain" name="email" required>
+            </div>
+        
+        <div>
+            <label for="age">Age:</label>
+        <br>
+        <input tye="number" id="age" name="age" min="1" max="150">
+        </div>
+        
+        <div>
+            <label for="feedback">Type Of Feedback:</label>
+            <br>
+            <select id="feedback-type" name="feedback-type">
+                
+                <option value="positive">positive</option>
+                <option value="negative">negative</option>
+                <option value="suggestion">suggestion</option>
+            </select>
+        </div>
+        <br>
+        <div>
+            <fieldset>
+                <legend>Services Used:</legend>
+                <input type="checkbox" id="service1" name="service1">
+                <label id="service1">service 1</label>
+                <br>
+                <input type="checkbox" id="service1" name="service1">
+                <label id="service1">service 1</label>
+                <br>
+                <input type="checkbox" id="service1" name="service1">
+                <label id="service1">service 1</label>
+            </fieldset>
+            <br>
+        <div>
+        <label for="text-area">Additional comments:</label>
+        <br>
+        <textarea cols="50" row="6" id="text-area" class="text-area-class"></textarea>
+        <br>
+        <button class="button">
+            submit button
+        </button>
+            </div>
+    </form>
+    </div>
+
+</body>
+</html>
